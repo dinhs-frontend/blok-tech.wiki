@@ -1,1 +1,0 @@
-1. Wanneer ik nieuwe interesse heb, wil ik deze kunnen toevoegen aan mijn profiel, zo dat mijn profiel altijd up to date is.
